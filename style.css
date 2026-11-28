@@ -1,0 +1,53 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: Arial, sans-serif; color: #202020;
+  background: #f4f5f6;
+}
+.header {
+  height: 64px; background: #111; color: white; display: flex;
+  align-items: center; justify-content: space-between; padding: 0 max(5%, calc((100% - 1050px)/2));
+}
+.logo { font-weight: 900; font-size: 22px; letter-spacing: 1px; }
+.logo span { color: #d5ff00; font-size: 13px; margin-left: 5px; }
+nav { color: #d5ff00; font-size: 14px; }
+nav span { color: #fff; margin-left: 22px; }
+.container { max-width: 900px; margin: 38px auto; padding: 0 18px; }
+.intro { margin-bottom: 24px; }
+.eyebrow { color: #777; font-size: 11px; letter-spacing: 2px; font-weight: bold; }
+h1 { margin: 8px 0; font-size: 32px; }
+.intro p:last-child { color: #666; }
+.panel {
+  background: white; border-radius: 12px; padding: 25px;
+  margin-bottom: 22px; box-shadow: 0 4px 18px #0000000a;
+}
+h2 { margin: 0 0 20px; font-size: 20px; }
+form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+label { display: flex; flex-direction: column; gap: 7px; font-size: 13px; font-weight: bold; }
+input, select {
+  width: 100%; padding: 12px; border: 1px solid #d9d9d9;
+  border-radius: 7px; font-size: 14px; background: white;
+}
+input:focus, select:focus { outline: 2px solid #d5ff00; border-color: #aaa; }
+button {
+  border: 0; border-radius: 7px; background: #d5ff00; color: #111;
+  font-weight: bold; padding: 13px 20px; cursor: pointer; align-self: end;
+}
+button:hover { background: #c4eb00; }
+.message { grid-column: 1 / -1; margin: 0; color: #397b22; font-size: 13px; }
+.section-heading { display: flex; justify-content: space-between; align-items: center; }
+.section-heading span { color: #777; font-size: 13px; }
+.booking-card {
+  border: 1px solid #e8e8e8; border-radius: 8px; padding: 15px;
+  display: flex; justify-content: space-between; gap: 15px; margin-top: 12px;
+}
+.booking-card strong { display: block; margin-bottom: 7px; }
+.booking-card p { margin: 4px 0; color: #666; font-size: 13px; }
+.cancel { background: #eee; padding: 9px 12px; height: fit-content; }
+.empty, .note { color: #888; font-size: 13px; }
+.note { text-align: center; }
+@media (max-width: 600px) {
+  form { grid-template-columns: 1fr; }
+  h1 { font-size: 26px; }
+  .booking-card { flex-direction: column; }
+  .header { padding: 0 18px; }
+}

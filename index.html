@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DDX Fitness — запись на тренировку</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">DDX <span>FITNESS</span></div>
+    <nav>Тренировки <span>Мои записи</span></nav>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">ЛИЧНЫЙ КАБИНЕТ</p>
+      <h1>Запись на тренировку</h1>
+      <p>Выберите занятие и удобное время.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Новая запись</h2>
+      <form id="bookingForm">
+        <label>Имя
+          <input id="name" type="text" placeholder="Например, Иван" required>
+        </label>
+        <label>Телефон
+          <input id="phone" type="tel" placeholder="+7 900 123-45-67" required>
+        </label>
+        <label>Тренировка
+          <select id="workout" required>
+            <option value="">Выберите тренировку</option>
+            <option>Тренажёрный зал</option>
+            <option>Групповая тренировка</option>
+            <option>Персональная тренировка</option>
+            <option>Растяжка</option>
+          </select>
+        </label>
+        <label>Дата
+          <input id="date" type="date" required>
+        </label>
+        <label>Время
+          <select id="time" required>
+            <option value="">Выберите время</option>
+            <option>10:00</option><option>12:00</option>
+            <option>15:00</option><option>18:00</option><option>20:00</option>
+          </select>
+        </label>
+        <button type="submit">Записаться</button>
+        <p id="message" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="panel bookings">
+      <div class="section-heading">
+        <h2>Мои записи</h2>
+        <span id="count">0 записей</span>
+      </div>
+      <div id="bookingList" class="booking-list">
+        <p class="empty">Пока нет записей.</p>
+      </div>
+    </section>
+    <p class="note">Демонстрационная версия. Записи сохраняются в браузере на этом устройстве.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
